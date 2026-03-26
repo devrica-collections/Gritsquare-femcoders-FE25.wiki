@@ -69,6 +69,8 @@ The delete button is represented by an SVG-icon that looks like a trashcan, to g
 
 ### Like animation
 
+This code generates a heart explosion animation when the like button is clicked. The heart explosion container is appended to each (noteCard) article element.
+
 ```javascript
  function heartExplosion (container, options = {}){
     
