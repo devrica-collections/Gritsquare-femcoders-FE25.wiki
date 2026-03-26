@@ -26,8 +26,26 @@
 #### Removing Messages
 #### Bubble notification
 #### Search for gif and adding to message
+```javascript
+    if (gifUrl) {
+        const gifImg = document.createElement('img');
+        gifImg.src = gifUrl;
+        gifImg.style.maxWidth = '100%';
+        gifImg.style.borderRadius = '8px';
+        gifImg.style.marginBottom = '10px';
+        noteCard.appendChild(gifImg);
+    }
 
-Used with [this api](https://docs.klipy.com/getting-started)
+    searchGifBtn.addEventListener('click', async () => {
+    clearSelectedGif();
+    const search = gifSearchInput.value.trim();
+    const gifs = await searchGifs(search);
+    displayGifResults(gifs, '#gifResults')
+})
+```
+The code above uses the exported functions from [`modules/gifapi`](https://github.com/devrica-collections/Gritsquare-femcoders-FE25/blob/main/modules/gifapi.js#L24-L79) and its a search button that calls the exported functions. On the main page the gifs are being rendered via liveupdate.
+
+Used with [klipy](https://docs.klipy.com/getting-started)
 
 #### Change color of post it
 
