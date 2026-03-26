@@ -12,5 +12,13 @@ Our group of 5 coders wanted to make a messageboard with positive vibes and enco
 
 ## Key Information
 ### APIs
+Firebase Realtime Database for storing data
+
+Klipy GIFapi for search gif [Klipy API Docs](https://docs.klipy.com/getting-started)
+
+Googlefonts for textfont
+
+Googletranslate for translation
+
 ### Project Status
 ### Last Updated
