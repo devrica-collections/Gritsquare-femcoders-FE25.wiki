@@ -27,6 +27,19 @@
 #### Removing Messages
 #### Like animation
 #### Bubble notification
+ 
+```Html (index.html) 
+<audio id="notifSound" src="./sound/Bubbles-sound-effect.mp3" preload="auto"></audio>
+```
+
+```Javascript (api.js)
+const notifSound = document.getElementById("notifSound");
+  notifSound.currentTime = 0; 
+ notifSound.play().catch(() => {});
+```
+
+The code above generates a bubble sound notification every time a message is displayed in the chat. The <audio> element is used to load the bubble sound effect. It is preloaded so it can play immediately when a message appears.  The audio file (Bubbles-sound-effect.mp3) is gathered from https://pixabay.com/sound-effects/search/bubbles/
+
 #### Search for gif and adding to message
 ```javascript
     if (gifUrl) {
