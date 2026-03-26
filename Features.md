@@ -26,6 +26,9 @@
 #### Removing Messages
 #### Bubble notification
 #### Search for gif and adding to message
+
+Used with [this api](https://docs.klipy.com/getting-started)
+
 #### Change color of post it
 
 ## Contributor Features
