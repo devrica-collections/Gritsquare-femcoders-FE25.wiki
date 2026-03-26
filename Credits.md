@@ -1,8 +1,14 @@
 # Credits
 
 ## Team Members
-### Project Lead/Owner
-### Core Team Members
+
+| Name | Role | Feature |
+|------|------|---------|
+| Erica | Project Leader | Search Gif |
+| Jenny | Project Member | Delete Message - Like Messages |
+| Elin | Project Member | Add message - New message noise notification |
+| Bianca | Project Member | Like button animation |
+| Emma | Project Member | |
 
 ## Contributors
 ### Mohammed - Profanity Filter
