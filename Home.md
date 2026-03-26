@@ -5,11 +5,11 @@ Our group of 5 coders wanted to make a messageboard with positive vibes and enco
 
 ## Key Information
 ### APIs
-Firebase Realtime Database for storing data
+[Firabse Realtime Database](https://firebase.google.com/docs) for storing data
 
-Klipy GIFapi for search gif [Klipy API Docs](https://docs.klipy.com/getting-started)
+[Klipy API Docs](https://docs.klipy.com/getting-started) for gif search
 
-Googlefonts for textfont
+[Google Fonts](https://developers.google.com/fonts/docs/getting_started) for textfont
 
 Googletranslate for translation
 
