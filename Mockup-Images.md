@@ -3,7 +3,7 @@
 ## Wireframes & Mockups
 ![Goodvibes-skiss](https://github.com/user-attachments/assets/9e6c5b82-1936-4683-b3df-7f075ec68541)
 
-https://www.canva.com/design/DAHETizWv1g/tq6-1ZqGb3n_1PPGa5Ep-w/viewutm_content=DAHETizWv1g&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h422795686d
+[Our canva link for better viewing](https://www.canva.com/design/DAHETizWv1g/tq6-1ZqGb3n_1PPGa5Ep-w/view?utm_content=DAHETizWv1g&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h422795686d)
 
 <img width="65" height="130" alt="1" src="https://github.com/user-attachments/assets/47ffef7b-778f-4527-bb30-f7efc3c6df09" />
 <img width="65" height="130" alt="2" src="https://github.com/user-attachments/assets/2f77c8f5-f71e-47ba-b8ca-6d6455da14e1" />
