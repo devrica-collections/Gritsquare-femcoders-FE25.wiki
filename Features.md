@@ -22,11 +22,74 @@
 
 ## Core team features
 
-#### Message Board
-#### Liking Messages
-#### Removing Messages
-#### Like animation
-#### Bubble notification
+### Message Board
+### Like Feature
+Users can not only spread good vibes with positive messages but also likes!
+Users can spread unlimited good vibes with unlimited likes for every message. Not only can the user read the positive messages but also see how much appreciation the messages they post get!
+
+```javascript
+likeBtn.addEventListener('click', async () => {
+       const postRef = ref(db, `messages/${id}/likes`);
+           await setTimeout(()=>{
+               noteCard.style.overflow="overflow" 
+               runTransaction(postRef, (currentLikes) => {
+           return (currentLikes || 0) + 1;
+       })
+})
+```
+The like button is created in a function called render. It is handled with an event-listener. When the user interacts with the button the amount of likes goes up by one. By default when a message is created it has 0 likes.
+
+
+### Delete Feature
+Although the website is enforced with a profanity filter, sometimes bad vibes can slip in. If there is a message that makes the user feel bad, the user has full control to remove it from the website. Plus we all have accidentally sent/posted something at least once in our lives. But on our website an accident is not the end of the world with a delete button.
+
+```javascript
+const deleteBtn = document.createElement('button');
+   deleteBtn.className = 'delete-btn';
+   deleteBtn.innerHTML = '<svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#BB271A"><path d="M280-120q-33 0-56.5-23.5T200-200v-520h-40v-80h200v-40h240v40h200v80h-40v520q0 33-23.5 56.5T680-120H280Zm400-600H280v520h400v-520ZM360-280h80v-360h-80v360Zm160 0h80v-360h-80v360ZM280-720v520-520Z"/></svg>';
+   deleteBtn.title = 'Delete message';
+
+
+   deleteBtn.addEventListener('click', async () => {
+       const confirmDelete = confirm("Are you sure you want to remove the good vibes? This cannot be undone.");
+      
+       if (confirmDelete) {
+           try {
+               const postRef = ref(db, `messages/${id}`);
+               await remove(postRef);
+           } catch (error) {
+               console.error("Error deleting message:", error);
+               alert("Could not delete message. Try again later.");
+           }
+       }
+   });
+   noteCard.appendChild(deleteBtn);
+```
+The delete button is represented by an SVG-icon that looks like a trashcan, to give users familiarity to what the button does. SVG-icons are practical because they are scalable and customizable. The delete button is also handled with an eventlistener. When the button is pressed the user will be alerted by what is about to happen so there won’t be accidental deletions. Once the user agree to proceed the program will look for the right message id and remove it from the firebase.
+
+### Like animation
+
+```javascript
+ function heartExplosion (container, options = {}){
+    
+        if(!container) return;
+        const num = options.num || 35;
+        const sizeMin = options.sizeMin || 10;
+        const sizeMax = options.sizeMax || 20;
+        const spread = options.spread ||300;
+        const colors = options.colors || ["#ff4d6d", "#ff758f", "#ff8fa3"];
+        const duration = options.duration || 900;
+
+ await   heartExplosion(likeBtn, {
+            num: 40,
+            sizeMin: 8,
+            sizeMax: 18,
+            spread: 300,
+            duration: 500,
+            colors: ["#ff4d6d", "#ff758f", "#ff8fa3"]});
+```
+
+### Bubble notification
  
 ```Html (index.html) 
 <audio id="notifSound" src="./sound/Bubbles-sound-effect.mp3" preload="auto"></audio>
@@ -40,7 +103,7 @@ const notifSound = document.getElementById("notifSound");
 
 The code above generates a bubble sound notification every time a message is displayed in the chat. The <audio> element is used to load the bubble sound effect. It is preloaded so it can play immediately when a message appears.  The audio file (Bubbles-sound-effect.mp3) is gathered from https://pixabay.com/sound-effects/search/bubbles/
 
-#### Search for gif and adding to message
+### Search for gif and adding to message
 ```javascript
     if (gifUrl) {
         const gifImg = document.createElement('img');
@@ -62,17 +125,17 @@ The code above uses the exported functions from [`modules/gifapi`](https://githu
 
 Used with [klipy](https://docs.klipy.com/getting-started)
 
-#### Change color of post it
+### Change color of post it
 
 ## Contributor Features
 
-#### Profanity Filter
-#### Likes Leaderboard
-#### Spawn bubbles and pop them
-#### Add emojis to message
-#### Translate page
-#### Anti-Spam
-#### Word counter
+### Profanity Filter
+### Likes Leaderboard
+### Spawn bubbles and pop them
+### Add emojis to message
+### Translate page
+### Anti-Spam
+### Word counter
 
 ## Feature Roadmap
 ### Planned Features
