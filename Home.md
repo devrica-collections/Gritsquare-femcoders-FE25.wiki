@@ -14,6 +14,8 @@ Our group of 5 coders wanted to make a messageboard with positive vibes and enco
 ### APIs
 Firebase Realtime Database for storing data
 
+[View exported functions here](https://github.com/devrica-collections/Gritsquare-femcoders-FE25/blob/main/modules/gifapi.js#L24-L79)
+
 Klipy GIFapi for search gif [Klipy API Docs](https://docs.klipy.com/getting-started)
 
 Googlefonts for textfont
