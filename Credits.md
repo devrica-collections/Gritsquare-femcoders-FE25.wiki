@@ -16,6 +16,7 @@
 ### Elias - Bubble Spawn & Pop Feature
 ### Jack - Emoji Support
 ### Ali - Anti-Spam & Translate Feature
+### Isabelle - Charachter limitation
 
 ## Acknowledgments
 ### Community Contributors
