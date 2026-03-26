@@ -1,5 +1,3 @@
-# CSS
-
 ## Color Palette (with hex codes)
 
 | Preview                                                         | Hex       | 
