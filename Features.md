@@ -6,6 +6,7 @@
 | Write a message and post it on homepage | Users can create and submit positive messages to the message board | Elin - Core Team |
 | Like others messages | Users can like messages from other community members | Jenny - Core Team |
 | Remove messages | Users can delete their own messages from the board | Jenny - Core Team |
+| Like animation | When users like a post there is an animation | Bianca - Core Team |
 | Bubble sound when new message gets added | Audio feedback plays when a new message is posted | Elin - Core Team |
 | Pick a gif with your message | Users can attach GIFs to their messages | Erica - Core team|
 | Pick a color of your post it note | When typing message, users can choose the color of their post it note | Emma - Core Team |
@@ -24,6 +25,7 @@
 #### Message Board
 #### Liking Messages
 #### Removing Messages
+#### Like animation
 #### Bubble notification
 #### Search for gif and adding to message
 ```javascript
