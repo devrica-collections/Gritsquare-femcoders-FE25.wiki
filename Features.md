@@ -1,6 +1,7 @@
 # Features
 
-## Core Features
+### Table of contents
+
 ### Message Board
 #### How to Post a Message
 #### Liking Mechanism
