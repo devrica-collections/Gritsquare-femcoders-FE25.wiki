@@ -13,5 +13,11 @@
 | ![Black](https://img.shields.io/badge/Black-000000?style=for-the-badge) | #000000 |
 
 ## Typography
+
+[Chicle](https://fonts.google.com/specimen/Chicle?preview.script=Latn)
 ## Visual Elements & Iconography
+Icons and logos drawn by Jenny
 ## Responsive Design Breakpoints
+Mobile: @media (min-width: 768px)
+
+Ipad and above: @media (min-width: 1024px)
