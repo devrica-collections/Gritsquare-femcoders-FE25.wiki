@@ -300,6 +300,8 @@ input.addEventListener("input", () => {
 ```
 [Character limiter](modules/textLimit.js)
 
+[Made by Isabelle](https://github.com/devrica-collections/Gritsquare-femcoders-FE25/wiki/Credits#character-limiter-isabellelj)
+
 ## Feature Roadmap
 ### Planned Features
 ### Known Issues
