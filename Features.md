@@ -18,6 +18,7 @@
 | Translate the page feature* | Allows users to translate the entire page into different languages | Ali - External |
 | Delay on sending messages, Anti-Spam* | Implements a cooldown period between message submissions to prevent spam | Ali - External |
 | Word counter* | Displays the character or word count for messages | Isabelle - External |
+| Nickname* | Choose nickname and display it | Isabelle - External |
 
 *Added by contributor
 
