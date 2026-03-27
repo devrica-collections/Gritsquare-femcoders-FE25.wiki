@@ -267,9 +267,38 @@ selectEl.addEventListener('change', () => {
 ```
 
 [Emoji Javascript](modules/emojis.js)
+
 ### Translate page
+```Java
+function loadGoogleScript() {
+  const script = document.createElement('script');
+
+  script.src = "https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit";
+  script.async = true;
+  script.defer = true;
+
+  document.body.appendChild(script);
+}
+```
+[Translate javascript](modules/translate.js)
 ### Anti-Spam
-### Word counter
+
+[Anti-Spam](modules/cooldown.js)
+### Character limiter
+```javascript
+const input = document.getElementById("messageInput");
+const counter = document.getElementById("counter");
+const maxLength = 200;
+
+input.addEventListener("input", () => {
+  if (input.value.length > maxLength) {
+    input.value = input.value.slice(0, maxLength);
+  }
+
+  counter.textContent = `${input.value.length}/${maxLength}`;
+});
+```
+[Character limiter](modules/textLimit.js)
 
 ## Feature Roadmap
 ### Planned Features
