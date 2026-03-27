@@ -10,6 +10,7 @@
 | Bubble sound when new message gets added | Audio feedback plays when a new message is posted | Elin - Core Team |
 | Pick a gif with your message | Users can attach GIFs to their messages | Erica - Core team|
 | Pick a color of your post it note | When typing message, users can choose the color of their post it note | Emma - Core Team |
+| Guidelines popup | A guideline popup that shows rules and how to act | Emma - Core Team |
 | Profanity filter* | Filters out inappropriate language in messages | Mohammed - External |
 | Likes leaderboard* | Displays top liked messages and users in a leaderboard | Isak - External  |
 | Button to spawn bubbles that can be popped* | Interactive bubble elements that users can click to pop | Elias - External |
@@ -190,6 +191,53 @@ initColorPicker();
 ```
 selectedColor is put in functions that decides what data is stored in the database
 
+
+### Guidelines popup
+```javascript
+// Open and close message form + guidelines
+const openBtn = document.querySelector('#openCard');
+const card = document.querySelector('#card');
+const guidelinesCard = document.querySelector('#guidelines');
+const closeBtn = document.querySelector('#closeBtn');
+const readGuidelinesBtn = document.getElementById('readGuidelinesBtn');
+// Function to check if 24h has passed since guidelines was closed
+function hasOneDayPassed() {
+   const lastClosed = localStorage.getItem("guidelinesClosedAt");
+   const oneDay = 24 * 60 * 60 * 1000; // 24 timmar i ms
+   const now = Date.now();
+// If no timestamp → assume never shown → show guidelines
+   if (!lastClosed) return true;
+   return (now - lastClosed) > oneDay;
+}
+// When “Write a message” button is clicked 
+openBtn.addEventListener('click', () => {
+   const cardWasHidden = card.classList.contains('hidden');
+   card.classList.toggle('hidden');
+   if (cardWasHidden) {
+// Automatically show guidelines IF 24h has passed
+       if (hasOneDayPassed()) {
+           guidelinesCard.classList.remove('hidden');
+       }
+   } else {
+// If form is manually closed → guidelines is closed
+       guidelinesCard.classList.add('hidden');
+   }
+});
+// Guidelines manually closed
+closeBtn.addEventListener('click', () => {
+   guidelinesCard.classList.add('hidden');
+// Timestamp is saved when user manually closes guidelines
+   localStorage.setItem("guidelinesClosedAt", Date.now());
+});
+//Open to read guidelines regardless of 24h timer (“Guidelines” button)
+readGuidelinesBtn.addEventListener('click', () => {
+   guidelinesCard.classList.remove('hidden');
+});
+
+```
+The guidelines feature shows up when the user clicks on the “Write a message” button for the first time then the timestamp is stored in Local Storage and the guidelines feature will automatically show up again like the first time after 24 hours. During the 24h period the user can still access the guidelines manually by clicking the “Guidelines” button at the top of the “Write a message” form. When closing the guidelines by clicking the X button the 24h timer restarts regardless of whether it opens automatically or manually. 
+
+The guidelines js code is somewhat integrated with the forms code since guidelines is connected to sending messages 
 
 
 ## Contributor Features
