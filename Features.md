@@ -212,6 +212,7 @@ This functions parameter is the original text input. The text goes through a fil
 [Filter function](modules/censor.js)
 
 Possible to add censored words via [Profanitylist](modules/profanityList.js)
+[Made by Mohammed](https://github.com/devrica-collections/Gritsquare-femcoders-FE25/wiki/Credits#profanity-filter-mohammed-alpha91)
 
 ### Likes Leaderboard
 
@@ -242,9 +243,11 @@ onValue(leaderBoardQuery, (snapshot) => {
 The like leaderboard uses firebase method `orderByChild` to sort the messages from most likes to least likes 
 
 [leaderboard function](modules/leaderBoard.js)
+[Made by Isak](https://github.com/devrica-collections/Gritsquare-femcoders-FE25/wiki/Credits#likes-leaderboard-isakgit24)
 ### Spawn bubbles and pop them
 
 [Bubble function](modules/bubble.js#L9-L50)
+[Made by Elias](https://github.com/devrica-collections/Gritsquare-femcoders-FE25/wiki/Credits#button-to-spawn-bubbles-that-pop-when-you-press-them-eliassjoholm)
 
 ### Add emojis to message
 ```javascript
@@ -267,6 +270,7 @@ selectEl.addEventListener('change', () => {
 ```
 
 [Emoji Javascript](modules/emojis.js)
+[Made by Jack](https://github.com/devrica-collections/Gritsquare-femcoders-FE25/wiki/Credits#add-emojis-to-messages-jackgustafsson)
 
 ### Translate page
 ```Java
@@ -281,9 +285,15 @@ function loadGoogleScript() {
 }
 ```
 [Translate javascript](modules/translate.js)
+
+[Made by Ali](https://github.com/devrica-collections/Gritsquare-femcoders-FE25/wiki/Credits#anti-spam-and-translate-button-hammadi15)
+
 ### Anti-Spam
 
 [Anti-Spam](modules/cooldown.js)
+
+[Made by Ali](https://github.com/devrica-collections/Gritsquare-femcoders-FE25/wiki/Credits#anti-spam-and-translate-button-hammadi15)
+
 ### Character limiter
 ```javascript
 const input = document.getElementById("messageInput");
