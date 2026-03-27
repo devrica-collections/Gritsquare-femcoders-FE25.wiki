@@ -17,7 +17,7 @@
 ### Button to spawn bubbles that pop when you press them [eliassjoholm](https://github.com/eliassjoholm)
 ### Add emojis to messages [jackgustafsson](https://github.com/jackgustafsson)
 ### Anti-spam and translate button [Hammadi15](https://github.com/Hammadi15)
-### Character limiter [isabelleLj](https://github.com/isabelleLj)
+### Character limiter and add nickname to message [isabelleLj](https://github.com/isabelleLj)
 
 
 ## Sources
