@@ -209,9 +209,9 @@ export function censorBadWords(text = "") {
 }
 ```
 This functions parameter is the original text input. The text goes through a filter that replaces the bad words with stars. RegEx is used to fight "leetspeak", trying to circumvent regular characters.
-[Filter function](modules/censor.js)
+[Filter function](https://github.com/devrica-collections/Gritsquare-femcoders-FE25/blob/main/modules/censor.js)
 
-Possible to add censored words via [Profanitylist](modules/profanityList.js)
+Possible to add censored words via [Profanitylist](https://github.com/devrica-collections/Gritsquare-femcoders-FE25/blob/main/modules/profanityList.js)
 
 [Made by Mohammed](https://github.com/devrica-collections/Gritsquare-femcoders-FE25/wiki/Credits#profanity-filter-mohammed-alpha91)
 
@@ -243,11 +243,11 @@ onValue(leaderBoardQuery, (snapshot) => {
 ```
 The like leaderboard uses firebase method `orderByChild` to sort the messages from most likes to least likes 
 
-[leaderboard function](modules/leaderBoard.js)
+[leaderboard function](https://github.com/devrica-collections/Gritsquare-femcoders-FE25/blob/main/modules/leaderBoard.js)
 [Made by Isak](https://github.com/devrica-collections/Gritsquare-femcoders-FE25/wiki/Credits#likes-leaderboard-isakgit24)
 ### Spawn bubbles and pop them
 
-[Bubble function](modules/bubble.js#L9-L50)
+[Bubble function](https://github.com/devrica-collections/Gritsquare-femcoders-FE25/blob/main/modules/bubble.js#L9-L50)
 
 [Made by Elias](https://github.com/devrica-collections/Gritsquare-femcoders-FE25/wiki/Credits#button-to-spawn-bubbles-that-pop-when-you-press-them-eliassjoholm)
 
@@ -271,7 +271,7 @@ selectEl.addEventListener('change', () => {
 })
 ```
 
-[Emoji Javascript](modules/emojis.js)
+[Emoji Javascript](https://github.com/devrica-collections/Gritsquare-femcoders-FE25/blob/main/modules/emojis.js)
 
 [Made by Jack](https://github.com/devrica-collections/Gritsquare-femcoders-FE25/wiki/Credits#add-emojis-to-messages-jackgustafsson)
 
@@ -287,13 +287,13 @@ function loadGoogleScript() {
   document.body.appendChild(script);
 }
 ```
-[Translate javascript](modules/translate.js)
+[Translate javascript](https://github.com/devrica-collections/Gritsquare-femcoders-FE25/blob/main/modules/translate.js)
 
 [Made by Ali](https://github.com/devrica-collections/Gritsquare-femcoders-FE25/wiki/Credits#anti-spam-and-translate-button-hammadi15)
 
 ### Anti-Spam
 
-[Anti-Spam](modules/cooldown.js)
+[Anti-Spam](https://github.com/devrica-collections/Gritsquare-femcoders-FE25/blob/main/modules/cooldown.js)
 
 [Made by Ali](https://github.com/devrica-collections/Gritsquare-femcoders-FE25/wiki/Credits#anti-spam-and-translate-button-hammadi15)
 
@@ -311,7 +311,7 @@ input.addEventListener("input", () => {
   counter.textContent = `${input.value.length}/${maxLength}`;
 });
 ```
-[Character limiter](modules/textLimit.js)
+[Character limiter](https://github.com/devrica-collections/Gritsquare-femcoders-FE25/blob/main/modules/textLimit.js)
 
 [Made by Isabelle](https://github.com/devrica-collections/Gritsquare-femcoders-FE25/wiki/Credits#character-limiter-isabellelj)
 
