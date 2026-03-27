@@ -23,6 +23,31 @@
 ## Core team features
 
 ### Message Board
+
+```html
+<form id="msgForm">
+  <input type="text" id="messageInput" placeholder="Write something..." required />
+  <button type="submit">Send</button>
+</form>
+```
+
+```javascript
+const form = document.querySelector('#msgForm');
+const input = document.querySelector('#messageInput');
+
+form.addEventListener("submit", (e) => {
+  e.preventDefault();
+
+  const text = input.value.trim();
+  if (!text) return;
+
+  form.reset();
+});
+```
+
+This feature allows users to write and send positive messages through a text input field. When submitted, the message is processed and added to the application. The form has a textfield (#messageinput) and a send button. It collects the value from the input field. The form resets after it’s been sent.  
+The application uses Firebase Realtime Database to store and retrieve messages.
+
 ### Like Feature
 Users can not only spread good vibes with positive messages but also likes!
 Users can spread unlimited good vibes with unlimited likes for every message. Not only can the user read the positive messages but also see how much appreciation the messages they post get!
@@ -128,6 +153,44 @@ The code above uses the exported functions from [`modules/gifapi`](https://githu
 Used with [klipy](https://docs.klipy.com/getting-started)
 
 ### Change color of post it
+
+This code allows you to choose a color for your post-it note before sending it. The colors the user can choose between are selected and put in to stay on the theme of the website, but still make the chatforum a little bit more fun and realistic with the different colored post-it notes.
+
+```html
+<div id="selectColor">
+<div id="color-1" class="color-option selected" 
+     data-color="#d6c5ef"></div>
+      <div id="color-2" class="color-option" 
+     data-color="#edcbf6"></div>
+	<!-- More color options.. -->
+</div>
+```
+
+Color options listed as separate empty div elements with the color code for each option, later to be styled in the css code 
+
+```javascript
+let selectedColor = '#d6c5ef';
+
+
+function initColorPicker() {
+   const colorOptions = document.querySelectorAll('.color-option');
+
+
+   colorOptions.forEach(option => {
+       option.style.backgroundColor = option.dataset.color;
+      
+       option.addEventListener('click', () => {
+           colorOptions.forEach(opt => opt.classList.remove('selected'));
+           option.classList.add('selected');
+           selectedColor = option.dataset.color;
+       });
+   });
+}
+initColorPicker();
+```
+selectedColor is put in functions that decides what data is stored in the database
+
+
 
 ## Contributor Features
 
