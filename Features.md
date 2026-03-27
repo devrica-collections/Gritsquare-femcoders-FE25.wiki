@@ -376,3 +376,10 @@ input.addEventListener("input", () => {
 [Character limiter](https://github.com/devrica-collections/Gritsquare-femcoders-FE25/blob/main/modules/textLimit.js)
 
 [Made by Isabelle](https://github.com/devrica-collections/Gritsquare-femcoders-FE25/wiki/Credits#character-limiter-isabellelj)
+
+
+### Add nickname
+<img width="507" height="255" alt="image" src="https://github.com/user-attachments/assets/bf98e124-85ab-4482-a5a9-5a30ce394915" />
+
+[Add nickname](https://github.com/devrica-collections/Gritsquare-femcoders-FE25/blob/main/modules/api.js#L77-L101)
+[Made by Isabelle](https://github.com/devrica-collections/Gritsquare-femcoders-FE25/wiki/Credits#character-limiter-isabellelj)
