@@ -22,7 +22,10 @@
 ### Community Contributors
 ### Sources
 
-[Klipy]
-[Firebase]
-[Googlefonts]
+[Klipy](https://docs.klipy.com/getting-started)
+
+[Firebase](https://firebase.google.com/)
+
+[Google Fonts](https://developers.google.com/fonts/docs/getting_started)
+
 [Googletranslate](https://www.w3schools.com/howto/howto_google_translate.asp)
