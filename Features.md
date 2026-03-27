@@ -264,6 +264,8 @@ selectEl.addEventListener('change', () => {
     message.selectionStart = message.selectionEnd = start + emoji.length
     message.dispatchEvent(new Event('input'))
 })
+```
+
 [Emoji Javascript](modules/emojis.js)
 ### Translate page
 ### Anti-Spam
