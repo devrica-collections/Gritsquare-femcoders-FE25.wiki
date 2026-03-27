@@ -243,7 +243,28 @@ The like leaderboard uses firebase method `orderByChild` to sort the messages fr
 
 [leaderboard function](modules/leaderBoard.js)
 ### Spawn bubbles and pop them
+
+[Bubble function](modules/bubble.js#L9-L50)
+
 ### Add emojis to message
+```javascript
+selectEl.addEventListener('change', () => {
+    const emoji = selectEl.value
+    if (!emoji) return
+
+    const start = message.selectionStart
+    const end = message.selectionEnd
+    const text = message.value
+
+    if (Array.from(message.value).length >= message.maxLength) return
+
+    message.value = text.slice(0, start) + emoji + text.slice(end)
+
+    message.focus()
+    message.selectionStart = message.selectionEnd = start + emoji.length
+    message.dispatchEvent(new Event('input'))
+})
+[Emoji Javascript](modules/emojis.js)
 ### Translate page
 ### Anti-Spam
 ### Word counter
