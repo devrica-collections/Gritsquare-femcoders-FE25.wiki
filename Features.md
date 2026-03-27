@@ -195,7 +195,53 @@ selectedColor is put in functions that decides what data is stored in the databa
 ## Contributor Features
 
 ### Profanity Filter
+```javascript
+import { profanityList } from "./profanityList.js";
+
+function escapeRegex(str) {
+  return str.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+}
+
+export function censorBadWords(text = "") {
+  const escapedWords = profanityList.map(escapeRegex);
+  const regex = new RegExp(`\\b(${escapedWords.join("|")})\\b`, "gi");
+  return text.replace(regex, (match) => "*".repeat(match.length));
+}
+```
+This functions parameter is the original text input. The text goes through a filter that replaces the bad words with stars. RegEx is used to fight "leetspeak", trying to circumvent regular characters.
+[Filter function](modules/censor.js)
+
+Possible to add censored words via [Profanitylist](modules/profanityList.js)
+
 ### Likes Leaderboard
+
+```javascript
+onValue(leaderBoardQuery, (snapshot) => {
+    const data = snapshot.val()
+    if (!data) return;
+
+    const leaderboard = Object.entries(data)
+        .map(([id, msg]) => ({
+            id,
+            text: msg.text,
+            likes: msg.likes
+
+        }))
+        .sort((a, b) => b.likes - a.likes)
+    console.log(leaderboard)
+
+    const listEl = document.querySelector('#leaderBoardList')
+    listEl.innerHTML = ''
+    leaderboard.forEach((item, index) => {
+        const li = document.createElement('li')
+        li.textContent = `${ index + 1 }. ${ item.text } - ❤️ ${ item.likes }`
+        listEl.appendChild(li)
+    })
+})
+```
+The like leaderboard uses firebase method `orderByChild` to sort the messages from most likes to least likes 
+
+[leaderboard function](modules/leaderBoard.js)
 ### Spawn bubbles and pop them
 ### Add emojis to message
 ### Translate page
