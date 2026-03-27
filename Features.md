@@ -195,10 +195,13 @@ selectedColor is put in functions that decides what data is stored in the databa
 ## Contributor Features
 
 ### Profanity Filter
+https://github.com/user-attachments/assets/358054b0-077e-4cea-afc2-c574cee6d14b
 ```javascript
 import { profanityList } from "./profanityList.js";
 
 function escapeRegex(str) {
+
+
   return str.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 }
 
@@ -216,11 +219,13 @@ Possible to add censored words via [Profanitylist](https://github.com/devrica-co
 [Made by Mohammed](https://github.com/devrica-collections/Gritsquare-femcoders-FE25/wiki/Credits#profanity-filter-mohammed-alpha91)
 
 ### Likes Leaderboard
-
+https://github.com/user-attachments/assets/81ab4dde-be33-496e-8046-adca663a1dfb
 ```javascript
 onValue(leaderBoardQuery, (snapshot) => {
     const data = snapshot.val()
     if (!data) return;
+
+
 
     const leaderboard = Object.entries(data)
         .map(([id, msg]) => ({
@@ -247,11 +252,16 @@ The like leaderboard uses firebase method `orderByChild` to sort the messages fr
 [Made by Isak](https://github.com/devrica-collections/Gritsquare-femcoders-FE25/wiki/Credits#likes-leaderboard-isakgit24)
 ### Spawn bubbles and pop them
 
+https://github.com/user-attachments/assets/1c2704ea-89a0-4373-a55c-a7514fbdac33
+
 [Bubble function](https://github.com/devrica-collections/Gritsquare-femcoders-FE25/blob/main/modules/bubble.js#L9-L50)
 
 [Made by Elias](https://github.com/devrica-collections/Gritsquare-femcoders-FE25/wiki/Credits#button-to-spawn-bubbles-that-pop-when-you-press-them-eliassjoholm)
 
+
 ### Add emojis to message
+https://github.com/user-attachments/assets/b5607f3f-61fc-4b6d-afdf-32747cf9a44f
+
 ```javascript
 selectEl.addEventListener('change', () => {
     const emoji = selectEl.value
@@ -276,6 +286,7 @@ selectEl.addEventListener('change', () => {
 [Made by Jack](https://github.com/devrica-collections/Gritsquare-femcoders-FE25/wiki/Credits#add-emojis-to-messages-jackgustafsson)
 
 ### Translate page
+https://github.com/user-attachments/assets/efafa2bd-954f-466b-a4df-5f00a7f6b0cd
 ```Java
 function loadGoogleScript() {
   const script = document.createElement('script');
@@ -292,12 +303,14 @@ function loadGoogleScript() {
 [Made by Ali](https://github.com/devrica-collections/Gritsquare-femcoders-FE25/wiki/Credits#anti-spam-and-translate-button-hammadi15)
 
 ### Anti-Spam
+https://github.com/user-attachments/assets/cd2e0da6-f704-4166-a351-fc8d2ac884ba
 
 [Anti-Spam](https://github.com/devrica-collections/Gritsquare-femcoders-FE25/blob/main/modules/cooldown.js)
 
 [Made by Ali](https://github.com/devrica-collections/Gritsquare-femcoders-FE25/wiki/Credits#anti-spam-and-translate-button-hammadi15)
 
 ### Character limiter
+https://github.com/user-attachments/assets/14d27491-d515-46ea-8d9f-c80fc220dbb6
 ```javascript
 const input = document.getElementById("messageInput");
 const counter = document.getElementById("counter");
@@ -314,8 +327,3 @@ input.addEventListener("input", () => {
 [Character limiter](https://github.com/devrica-collections/Gritsquare-femcoders-FE25/blob/main/modules/textLimit.js)
 
 [Made by Isabelle](https://github.com/devrica-collections/Gritsquare-femcoders-FE25/wiki/Credits#character-limiter-isabellelj)
-
-## Feature Roadmap
-### Planned Features
-### Known Issues
-### Enhancement Ideas
