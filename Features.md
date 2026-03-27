@@ -212,6 +212,7 @@ This functions parameter is the original text input. The text goes through a fil
 [Filter function](modules/censor.js)
 
 Possible to add censored words via [Profanitylist](modules/profanityList.js)
+
 [Made by Mohammed](https://github.com/devrica-collections/Gritsquare-femcoders-FE25/wiki/Credits#profanity-filter-mohammed-alpha91)
 
 ### Likes Leaderboard
@@ -247,6 +248,7 @@ The like leaderboard uses firebase method `orderByChild` to sort the messages fr
 ### Spawn bubbles and pop them
 
 [Bubble function](modules/bubble.js#L9-L50)
+
 [Made by Elias](https://github.com/devrica-collections/Gritsquare-femcoders-FE25/wiki/Credits#button-to-spawn-bubbles-that-pop-when-you-press-them-eliassjoholm)
 
 ### Add emojis to message
@@ -270,6 +272,7 @@ selectEl.addEventListener('change', () => {
 ```
 
 [Emoji Javascript](modules/emojis.js)
+
 [Made by Jack](https://github.com/devrica-collections/Gritsquare-femcoders-FE25/wiki/Credits#add-emojis-to-messages-jackgustafsson)
 
 ### Translate page
