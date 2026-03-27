@@ -11,7 +11,7 @@ Our group of 5 coders wanted to make a messageboard with positive vibes and enco
 
 [Google Fonts](https://developers.google.com/fonts/docs/getting_started) for textfont
 
-Googletranslate for translation
+[Google Translate](https://www.w3schools.com/howto/howto_google_translate.asp) for translation
 
 ### Project Status
 ...Being worked on
