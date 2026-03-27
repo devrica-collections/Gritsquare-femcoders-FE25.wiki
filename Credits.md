@@ -8,7 +8,7 @@
 | Jenny | Project Member | Delete Message - Like Messages |
 | Elin | Project Member | Add message - New message noise notification |
 | Bianca | Project Member | Like button animation |
-| Emma | Project Member | |
+| Emma | Project Member | Color picker for message note |
 
 ## Contributors
 ### Mohammed - Profanity Filter
@@ -21,3 +21,8 @@
 ## Acknowledgments
 ### Community Contributors
 ### Sources
+
+[Klipy]
+[Firebase]
+[Googlefonts]
+[Googletranslate](https://www.w3schools.com/howto/howto_google_translate.asp)
