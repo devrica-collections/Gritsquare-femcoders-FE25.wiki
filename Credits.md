@@ -8,7 +8,7 @@
 | Jenny | Project Member | Delete Message - Like Messages |
 | Elin | Project Member | Add message - New message noise notification |
 | Bianca | Project Member | Like button animation |
-| Emma | Project Member | Color picker for message note |
+| Emma | Project Member | Color picker for message note - Guidelines |
 
 ## Contributors
 
